@@ -25,3 +25,11 @@ htmlcov/
 .DS_Store
 .vscode/
 .idea/
+
+# OS files
+.DS_Store
+
+# Local data and generated analytics
+data/*
+!data/.gitkeep
+reports/
